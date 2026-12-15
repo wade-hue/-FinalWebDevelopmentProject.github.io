@@ -1,0 +1,287 @@
+.hobbies-main {
+  padding-bottom: 2rem;
+}
+
+.hobbies-intro {
+  max-width: 760px;
+  margin: 0 auto 2rem;
+  color: #687875;
+  font-family: "Lora", serif;
+  text-align: center;
+}
+
+.activity-overview {
+  max-width: 1050px;
+  margin: 0 auto 2rem;
+  padding: 1.5rem;
+  background: #f4f8f6;
+  border: 1px solid #e2eae6;
+  border-radius: 12px;
+}
+
+.activity-overview h2,
+.hobby-video-section h2,
+.tableau-section h2 {
+  margin: 0 0 1.25rem;
+  color: #203936;
+  font-family: "Open Sans", sans-serif;
+  font-size: 1.5rem;
+  font-weight: 700;
+  text-align: center;
+}
+
+.activity-category-list {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 1rem;
+  margin: 0;
+  padding-left: 0;
+  list-style-position: inside;
+}
+
+.activity-category-list > li {
+  padding: 1rem;
+  color: #203936;
+  font-family: "Open Sans", sans-serif;
+  font-weight: 700;
+  background: #fff;
+  border: 1px solid #e2eae6;
+  border-radius: 9px;
+}
+
+.activity-category-list ul {
+  margin-top: 0.6rem;
+  padding-left: 1.25rem;
+  color: #687875;
+  font-weight: 400;
+  list-style-position: outside;
+}
+
+.activity-category-list ul li {
+  margin: 0.35rem 0;
+}
+
+.activity-category-list a {
+  color: #326f60;
+  text-decoration: underline;
+  text-underline-offset: 0.15em;
+}
+
+.hobby-gallery {
+  display: grid;
+  max-width: 1050px;
+  gap: 1.25rem;
+  margin: 0 auto;
+}
+
+.hobby-entry {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1.1fr);
+  align-items: center;
+  gap: 1.5rem;
+  padding: 1.25rem;
+  background: #fff;
+  border: 1px solid #e2eae6;
+  border-radius: 12px;
+  box-shadow: 0 8px 22px rgba(26, 54, 51, 0.045);
+}
+
+.hobby-photo-frame {
+  aspect-ratio: 4 / 3;
+  overflow: hidden;
+  background: #edf1ef;
+  border-radius: 9px;
+}
+
+.hobby-photo-frame img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+}
+
+.hobby-description {
+  min-height: 120px;
+  padding: 1rem 1.25rem;
+  border-left: 3px solid #4d9584;
+}
+
+.hobby-description h2 {
+  margin: 0 0 0.6rem;
+  color: #203936;
+  font-family: "Open Sans", sans-serif;
+  font-size: 1.2rem;
+  font-weight: 700;
+}
+
+.hobby-description p {
+  margin: 0;
+  color: #687875;
+  font-family: "Lora", serif;
+  font-size: 0.95rem;
+}
+
+.hobby-video-section {
+  max-width: 860px;
+  margin: 3rem auto 0;
+  padding: 1.5rem;
+  background: #f4f8f6;
+  border: 1px solid #e2eae6;
+  border-radius: 12px;
+  scroll-margin-top: 1rem;
+}
+
+.hobby-video-frame {
+  position: relative;
+  aspect-ratio: 16 / 9;
+  overflow: hidden;
+  background: #101715;
+  border-radius: 9px;
+}
+
+.hobby-video-frame iframe {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  border: 0;
+}
+
+.tableau-section {
+  position: relative;
+  left: 50%;
+  width: calc(100vw - 3rem);
+  max-width: 1400px;
+  margin: 3rem auto 0;
+  padding: 1.5rem;
+  background: #f4f8f6;
+  border: 1px solid #e2eae6;
+  border-radius: 12px;
+  transform: translateX(-50%);
+}
+
+.tableau-section > p {
+  color: #687875;
+  font-family: "Lora", serif;
+  text-align: center;
+}
+
+.tableau-layout {
+  display: grid;
+  grid-template-columns: minmax(0, 980px) minmax(260px, 1fr);
+  gap: 1.5rem;
+  align-items: start;
+}
+
+.tableau-frame {
+  width: 100%;
+  max-width: 980px;
+  height: 900px;
+  overflow: hidden;
+  background: #fff;
+  border-radius: 9px;
+}
+
+.tableau-frame iframe {
+  width: 100%;
+  height: 100%;
+  border: 0;
+}
+
+.storm-notes {
+  display: grid;
+  gap: 1rem;
+}
+
+.storm-personal-note,
+.storm-facts {
+  padding: 1.5rem;
+  background: #fff;
+  border: 1px solid #dfe9e5;
+  border-top: 4px solid #326f60;
+  border-radius: 9px;
+  color: #40504c;
+}
+
+.storm-personal-note h3,
+.storm-facts h3 {
+  margin: 0 0 0.75rem;
+  color: #244b42;
+  font-size: 1.2rem;
+}
+
+.storm-personal-note p,
+.storm-facts p {
+  margin: 0 0 0.75rem;
+  font-size: 1rem;
+  line-height: 1.6;
+}
+
+.storm-personal-note p:last-child {
+  margin-bottom: 0;
+}
+
+.storm-facts ul {
+  margin: 0;
+  padding-left: 1.2rem;
+}
+
+.storm-facts li {
+  margin-bottom: 0.75rem;
+  line-height: 1.6;
+}
+
+.storm-facts li:last-child {
+  margin-bottom: 0;
+}
+
+.storm-facts .storm-source {
+  margin: 1rem 0 0;
+  font-size: 0.875rem;
+}
+
+.tableau-section .tableau-credit {
+  margin: 1rem 0 0;
+  font-size: 0.9rem;
+}
+
+.tableau-credit a {
+  color: #326f60;
+}
+
+@media (max-width: 1352px) {
+  .tableau-layout {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .tableau-frame,
+  .storm-notes {
+    width: 100%;
+    max-width: 980px;
+    margin: 0 auto;
+  }
+}
+
+@media (max-width: 767.98px) {
+  .hobby-entry {
+    grid-template-columns: 1fr;
+    gap: 1rem;
+    padding: 1rem;
+  }
+
+  .tableau-section {
+    width: calc(100vw - 1rem);
+    padding: 1rem;
+  }
+
+  .tableau-frame {
+    height: 850px;
+  }
+
+  .hobby-description {
+    min-height: 0;
+    padding: 1rem 0.25rem 0.25rem;
+    border-top: 3px solid #4d9584;
+    border-left: 0;
+  }
+}
